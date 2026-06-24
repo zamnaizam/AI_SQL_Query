@@ -1,0 +1,32 @@
+# AI Frameworks
+langchain
+llama-index
+crewai
+chromadb
+
+# LLMs & Embeddings
+openai
+transformers
+sentence-transformers
+
+# Backend & API
+fastapi
+uvicorn
+pydantic
+
+# Database Drivers
+sqlalchemy 
+psycopg2-binary # PostgreSQL
+pyodbc          # SQL Server
+mysql-connector-python
+snowflake-connector-python
+
+# Additional Tools
+tqdm
+python-dotenv   # Environment Variables
+loguru          # Logging
+streamlit       # Frontend UI
+langchain-openai # LangChain OpenAI Integration
+langchain-google-genai # LangChain Gemini Integration
+sqlparse        # SQL parser and validator
+
